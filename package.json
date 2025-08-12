@@ -1,0 +1,20 @@
+{
+  "name": "html2pdf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node html2pdf.js",
+    "convert": "node html2pdf.js",
+    "convert:no-breaks": "node html2pdf.js --page-breaks none",
+    "convert:a4": "node html2pdf.js --page-breaks a4",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "puppeteer": "^24.16.1"
+  }
+}

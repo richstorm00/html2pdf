@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Document</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        .highlight {
+            background-color: #fffacd;
+            padding: 15px;
+            border-left: 4px solid #f39c12;
+            margin: 20px 0;
+        }
+        .info-box {
+            background-color: #ecf0f1;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML to PDF Conversion Test Document</h1>
+    
+    <p>This is a sample HTML document designed to test the HTML to PDF conversion capabilities. It includes various HTML elements and styling to ensure the converter handles different content types properly.</p>
+
+    <h2>1. Text Formatting</h2>
+    <p>This paragraph contains <strong>bold text</strong>, <em>italic text</em>, and <u>underlined text</u>. We can also use <code>inline code</code> for technical documentation.</p>
+
+    <div class="highlight">
+        <strong>Important Note:</strong> This is a highlighted section that draws attention to important information.
+    </div>
+
+    <h2>2. Lists</h2>
+    <h3>Unordered List</h3>
+    <ul>
+        <li>First item</li>
+        <li>Second item with sub-items:
+            <ul>
+                <li>Sub-item A</li>
+                <li>Sub-item B</li>
+            </ul>
+        </li>
+        <li>Third item</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Step one</li>
+        <li>Step two</li>
+        <li>Step three</li>
+    </ol>
+
+    <div class="page-break"></div>
+
+    <h2>3. Tables</h2>
+    <p>Here's a sample table with data:</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Widget A</td>
+                <td>$10.00</td>
+                <td>5</td>
+                <td>$50.00</td>
+            </tr>
+            <tr>
+                <td>Widget B</td>
+                <td>$15.00</td>
+                <td>3</td>
+                <td>$45.00</td>
+            </tr>
+            <tr>
+                <td>Widget C</td>
+                <td>$7.50</td>
+                <td>10</td>
+                <td>$75.00</td>
+            </tr>
+            <tr>
+                <td colspan="3"><strong>Grand Total</strong></td>
+                <td><strong>$170.00</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>4. Information Boxes</h2>
+    <div class="info-box">
+        <h3>Did you know?</h3>
+        <p>PDF stands for Portable Document Format. It was developed by Adobe in 1993 and has become the standard for document sharing across different platforms.</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <h2>5. Code Examples</h2>
+    <p>Here's an example of how to use the converter:</p>
+    
+    <div style="background-color: #2d2d2d; color: #f8f8f2; padding: 15px; border-radius: 5px; font-family: 'Courier New', monospace;">
+        <pre style="margin: 0;">
+# Convert with A4 page breaks (default)
+node html2pdf.js
+
+# Convert with no page breaks
+node html2pdf.js --page-breaks none
+
+# Specify custom input and output
+node html2pdf.js -i myfile.html -o myfile.pdf</pre>
+    </div>
+
+    <h2>6. Long Content Section</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    
+    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+
+    <div class="page-break"></div>
+
+    <h2>7. Conclusion</h2>
+    <p>This document has demonstrated various HTML elements and their conversion to PDF format. The converter should handle:</p>
+    <ul>
+        <li>Text formatting and styles</li>
+        <li>Lists (ordered and unordered)</li>
+        <li>Tables with complex structures</li>
+        <li>Custom CSS styling</li>
+        <li>Page breaks (when enabled)</li>
+        <li>Code blocks and preformatted text</li>
+    </ul>
+
+    <div class="highlight" style="margin-top: 30px;">
+        <p style="margin: 0;"><strong>End of Document</strong> - Generated on <script>document.write(new Date().toLocaleDateString());</script></p>
+    </div>
+</body>
+</html>
